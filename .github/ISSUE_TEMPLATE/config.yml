@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Read the FAQ first
+    url: https://github.com/necro-leviathan/Wall-of-Followers#faq
+    about: Most setup questions (not updating, Reconnect, Premium, hiding a viewer, deleting data) are answered here.
+  - name: What's new (patch notes)
+    url: https://github.com/necro-leviathan/Wall-of-Followers/blob/main/CHANGELOG.md
+    about: See what changed in each version.
+  - name: Privacy notice
+    url: https://follower-wall.necro-leviathan.workers.dev/privacy
+    about: What the extension stores and how to delete it.

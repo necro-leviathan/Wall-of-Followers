@@ -4,7 +4,7 @@
 
 **A Twitch panel that shows every follower, ranked from #1 – and keeps long-time followers' ranks safe.**
 
-[**Install on Twitch**](TWITCH-LISTING-LINK) · [What's new](CHANGELOG.md) · [Report a bug](../../issues/new?template=bug_report.yml) · [Suggest a feature](../../issues/new?template=feature_request.yml) · [Privacy](https://follower-wall.necro-leviathan.workers.dev/privacy)
+[**Install on Twitch**](https://dashboard.twitch.tv/extensions/2z59ufwfeho545sd9whx64uj2fpp5g) · [What's new](CHANGELOG.md) · [Report a bug](../../issues/new?template=bug_report.yml) · [Suggest a feature](../../issues/new?template=feature_request.yml) · [Privacy](https://follower-wall.necro-leviathan.workers.dev/privacy)
 
 <img src="docs/images/themes.png" alt="The panel in its three themes: Abyss, Frost and Neon" width="760">
 
@@ -21,11 +21,11 @@
 - **Three free themes.** Abyss, Frost and Neon – plus five more with Premium.
 - **No setup work.** Install it, click **Connect with Twitch**, and you're done. New followers show up within about 3 hours.
 
-<div align="center"><img src="docs/images/me-and-search.png" alt="Pressing Me jumps to your row; search finds anyone" width="560"></div>
+<div align="center"><img src="docs/images/me-and-search.png" alt="Search by name, press Me to jump to your own row, or switch to the Newest tab" width="760"></div>
 
 ## Set it up (2 minutes)
 
-1. Open the [extension page](TWITCH-LISTING-LINK) and click **Install**.
+1. Open the [extension page](https://dashboard.twitch.tv/extensions/2z59ufwfeho545sd9whx64uj2fpp5g) and click **Install**.
 2. Go to **Creator Dashboard → Extensions → My Extensions**, find **Wall of Followers**, and click the **gear icon (Settings)**.
 3. Click **Connect with Twitch** and approve *"View your channel's follower list"*.
 4. Click **Activate → Panel**. The wall appears on your channel's **About** page within a minute.
@@ -44,6 +44,12 @@ Premium is optional. **The free wall keeps working exactly as it is.**
 | Studio: row size, corners, show/hide pictures, dates, count, badges | | ✓ |
 | Your own rank rules (lock age 7–180 days, grace 1–30 days) | | ✓ |
 | Download your followers as a CSV file | | ✓ |
+
+<div align="center">
+<img src="docs/images/premium-themes.png" alt="The five premium themes: Sakura, Emerald, Inferno, Royal and Mono" width="900">
+<br><br>
+<img src="docs/images/studio.png" alt="Studio in Settings: change text, fonts and colours with a live preview" width="560">
+</div>
 
 **How to get it:** subscribe to [Necro_Leviathan on Twitch](https://www.twitch.tv/subs/necro_leviathan) – any tier, Prime or a gifted sub all count. Then open the extension's Settings and press **Check again**.
 
@@ -129,7 +135,7 @@ Ask the streamer: they can hide or remove you from their Settings in a few secon
 
 - **Bug or something broken?** [Open a bug report](../../issues/new?template=bug_report.yml).
 - **Idea for a new feature?** [Suggest it](../../issues/new?template=feature_request.yml), and give a 👍 to ideas you like.
-- **Anything private** (for example, about your account): email **SUPPORT-EMAIL**.
+- **Anything private** (for example, about your account): email **cosmicryzendragon@gmail.com**.
 
 > ⚠️ Issues are **public**. Never post passwords, tokens, emails or other personal information in them.
 
